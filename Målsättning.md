@@ -1,12 +1,29 @@
 ## Språk
-* Brainfuck
-* Arnold C
-* TrumpScript
-* etc
+* Ruby
+* Javascript
+* Möjligtvis Elixir
 
 ## Ramverk
-* Lorem Ipsum
+* Ruby on Rails
+* React
+
+## Test-ramverk
+* Cypress
+* Circle Ci & travis
 
 ## Program
-* World of Warcraft
-* MineCraft Vanilla
+* Pivotaltracker
+* Monday
+* Hubspot
+
+## Bibliotek 
+* Sorcery
+* Components
+* Pry-rails
+* Dotenv-rails
+
+## Kodstandard
+* Varvets Rubycop
+
+## Rekommenderad hemsida att titta på
+* Teamtreehouse
