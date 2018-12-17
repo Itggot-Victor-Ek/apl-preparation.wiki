@@ -1,6 +1,6 @@
-# Exempelprojekt
-Beskrivning
-Tjossan
+# Setup React project
+## Beskrivning
+Bara sätta upp grunderna för React
 
 ## Språk, ramverk och program
 * Ruby
