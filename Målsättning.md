@@ -4,6 +4,10 @@
 * Möjligtvis Elixir
 * Sass
 * Erb
+* Graphql
+
+## DBMS
+* Postgress
 
 ## Ramverk
 * Ruby on Rails
@@ -24,6 +28,7 @@
 * Monday
 * Hubspot
 * Slack
+* Docker
 
 ## Bibliotek 
 * Sorcery
