@@ -3,7 +3,6 @@
 * Javascript
 * Möjligtvis Elixir
 * Sass
-* Html
 * Erb
 
 ## Ramverk
