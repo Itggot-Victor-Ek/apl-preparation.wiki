@@ -20,3 +20,12 @@ imon ska jag fortsätta med react och börja skriva lite i den
 Gjorde en till branch med bara react. Började göra saker själv i den. Hade lite problem med hut jag skulle göra med Router men löste det relativt snabbt. imon ska jag nog forsätta med denna branchen och kanske börja med något nytt
 
 ## 19/12
+ajdå, här glömde jag skriva, men jag tror jag fortsatte eller så gjorde jag inget... kommer inte ihåg 👍 
+
+## 8/1
+Började på att göra en Ica Bröö sida för att visa olika bröö osv, hade lite svårt med att komma igång igen. Nästa gång ska jag bara fortsätta att få igång allt.
+
+## 9/1
+Började få in bilder osv för att visa bröö, inget speciellt svårt och allt gick bra, nästa gång ska jag göra så man kan gå in på specifika bröö.
+
+## 10/1
