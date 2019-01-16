@@ -28,4 +28,10 @@ Började på att göra en Ica Bröö sida för att visa olika bröö osv, hade l
 ## 9/1
 Började få in bilder osv för att visa bröö, inget speciellt svårt och allt gick bra, nästa gång ska jag göra så man kan gå in på specifika bröö.
 
-## 10/1
+## 14/1
+Började på rails och react, tog bara det gammla jag hade och fick det att fungera med rails. Problem jag hade var att det var lite svårt att veta hur man gjorde allt med rails och hur man skicka props etc. Nästa gång ska jag fortsätta med att bara ta in det gammla jag gjorde eftersom jag inte hann allt.
+
+## 15/1
+Implementerat mer av det jag hade tidigare. Det som var svårt var att förstå hur css länkades men lyckades efter ett tag, var lättare än vad jag trodde. Nästa gång ska jag försöka få in bilder från databasen
+
+## 16/1 Lyckades med att både få in bilder i databasen med seed fil samt att hämta dem från databasen, dock är det inte gjort på ett bra sätt alls och det måste göras om pga säkerhets problem och dålig skriven kod. Det jag hade mest problem med var att få bild url eftersom rails gör något knasigt med bilderna man sparar. Nästa gång ska jag antingen förbättra sättet jag hämtar bilder eller göra så man kan trycka på specifika bilder och komma till sidan om den bilden. 
