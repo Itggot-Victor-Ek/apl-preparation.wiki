@@ -34,4 +34,5 @@ Började på rails och react, tog bara det gammla jag hade och fick det att fung
 ## 15/1
 Implementerat mer av det jag hade tidigare. Det som var svårt var att förstå hur css länkades men lyckades efter ett tag, var lättare än vad jag trodde. Nästa gång ska jag försöka få in bilder från databasen
 
-## 16/1 Lyckades med att både få in bilder i databasen med seed fil samt att hämta dem från databasen, dock är det inte gjort på ett bra sätt alls och det måste göras om pga säkerhets problem och dålig skriven kod. Det jag hade mest problem med var att få bild url eftersom rails gör något knasigt med bilderna man sparar. Nästa gång ska jag antingen förbättra sättet jag hämtar bilder eller göra så man kan trycka på specifika bilder och komma till sidan om den bilden. 
+## 16/1 
+Lyckades med att både få in bilder i databasen med seed fil samt att hämta dem från databasen, dock är det inte gjort på ett bra sätt alls och det måste göras om pga säkerhets problem och dålig skriven kod. Det jag hade mest problem med var att få bild url eftersom rails gör något knasigt med bilderna man sparar. Nästa gång ska jag antingen förbättra sättet jag hämtar bilder eller göra så man kan trycka på specifika bilder och komma till sidan om den bilden. 
